@@ -32,7 +32,7 @@ A comprehensive ASP.NET Core Minimal API that serves data on Nairobi matatu rout
 
 1. **Clone or download the project**
    ```bash
-   cd "c:\Users\vpoze\OneDrive\Desktop\Public Transport API"
+   git clone https://github.com/Vicky642/KenyanTransportAPI
    ```
 
 2. **Restore NuGet packages**
@@ -225,7 +225,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-For support, email [your-email@example.com] or create an issue in the repository.
+For support, email vickymuchiri64@gmail.com or create an issue in the repository.
 
 ---
 
